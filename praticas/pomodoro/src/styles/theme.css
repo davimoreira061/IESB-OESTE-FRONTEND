@@ -1,55 +1,62 @@
 :root {
-  --gray-100: #e6e9f0;
-  --gray-200: #cdd3e1;
-  --gray-300: #aab3cc;
-  --gray-400: #555f7d;
-  --gray-500: #454f6a;
-  --gray-600: #363d56;
-  --gray-700: #272f43;
-  --gray-800: #181f2e;
-  --gray-900: #494242;
+ 
+  --gray-100: #eef0f6;
+  --gray-200: #d5d9e8;
+  --gray-300: #9aa3bf;
+  --gray-400: #5a6380;
+  --gray-500: #434b66;
+  --gray-600: #2f364f;
+  --gray-700: #1e2438;
+  --gray-800: #141929;
+  --gray-900: #0d1120;
 
-  --primary-light: #0FFCBE;
-  --primary: #0FFCBE;
-  --primary-dark: #0056b3;
+ 
+  --primary-light: #ffb38a;
+  --primary: #ff7f50;
+  --primary-dark: #e05c2a;
 
-  --link-color: #000000;
-  --link-hover: #000000;
 
-  --success: #c52222;
-  --warning: #eab308;
-  --error: #991b1b;
-  --info: #0ea5e9;
+  --link-color: #ff9e72;
+  --link-hover: #ffb38a;
 
-  --text-over-primary: #f0e6e6;
-  --text-over-primary-dark: #e6e9f0;
-  --text-over-primary-light: #0a0f1a;
-  --text-over-success: #0a0f1a;
-  --text-over-warning: #0a0f1a;
-  --text-over-error: #e6e9f0;
-  --text-over-info: #0a0f1a;
+ 
+  --success: #3ecf8e;
+  --warning: #f5a623;
+  --error:   #e05c5c;
+  --info:    #5ba8f5;
 
-  --text-default: #e6e9f0;
-  --text-muted: #aab3cc;
+ 
+  --text-over-primary:       #1e2438;
+  --text-over-primary-dark:  #eef0f6;
+  --text-over-primary-light: #1e2438;
+  --text-over-success:       #0d1120;
+  --text-over-warning:       #0d1120;
+  --text-over-error:         #eef0f6;
+  --text-over-info:          #0d1120;
 
-  --disabled: #000000;
-  --text-disabled: #000000;
+  
+  --text-default: #eef0f6;
+  --text-muted:   #9aa3bf;
+
+
+  --disabled:      #2f364f;
+  --text-disabled: #5a6380;
 }
 
 :root[data-theme='light'] {
-  --gray-100: #1a0a0a;
-  --gray-200: #181f2e;
-  --gray-300: #272f43;
-  --gray-400: #363d56;
-  --gray-500: #454f6a;
-  --gray-600: #555f7d;
-  --gray-700: #aab3cc;
-  --gray-800: #cdd3e1;
-  --gray-900: #e6e9f0;
+  --gray-100: #0d1120;
+  --gray-200: #141929;
+  --gray-300: #1e2438;
+  --gray-400: #2f364f;
+  --gray-500: #434b66;
+  --gray-600: #5a6380;
+  --gray-700: #9aa3bf;
+  --gray-800: #d5d9e8;
+  --gray-900: #f4f5fa;
 
-  --text-default: #193061;
-  --text-muted: #272f43;
+  --text-default: #1e2438;
+  --text-muted:   #434b66;
 
-  --link-color: #0b8a60;
-  --link-hover: #065f46;
+  --link-color: #c0512a;
+  --link-hover: #e05c2a;
 }

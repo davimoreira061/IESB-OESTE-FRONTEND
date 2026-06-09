@@ -3,30 +3,32 @@
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  background-color: #121214;
+  background-color: #0d1120;
   font-family: 'Roboto', sans-serif;
-  color: #e1e1e6;
+  color: #eef0f6;
 }
 
 .card {
-  background-color: #202024;
+  background-color: #141929;
   padding: 2.5rem;
   border-radius: 8px;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
-  border: 1px solid #323238;
+  border: 1px solid #2f364f;
   width: 100%;
   max-width: 400px;
   text-align: center;
 }
+
 .cardTitle {
   margin-bottom: 1.5rem;
-  color: #b32424;
+  color: #ff7f50;
   font-size: 1.75rem;
   font-weight: bold;
 }
+
 .card h2 {
   margin-bottom: 1.5rem;
-  color: #e1e1e6;
+  color: #eef0f6;
   font-size: 1.75rem;
   font-weight: bold;
 }
@@ -46,36 +48,36 @@
 .inputGroup label {
   margin-bottom: 0.5rem;
   font-weight: 500;
-  color: #c4c4cc;
+  color: #9aa3bf;
   font-size: 0.875rem;
 }
 
 .inputGroup input {
   padding: 0.875rem;
-  background-color: #121214;
-  border: 1px solid #323238;
+  background-color: #0d1120;
+  border: 1px solid #2f364f;
   border-radius: 6px;
   font-size: 1rem;
-  color: #e1e1e6;
+  color: #eef0f6;
   transition:
     border-color 0.2s,
     box-shadow 0.2s;
 }
 
 .inputGroup input::placeholder {
-  color: #7c7c8a;
+  color: #5a6380;
 }
 
 .inputGroup input:focus {
   outline: none;
-  border-color: #ff0000;
-  box-shadow: 0 0 0 1px #ff0000;
+  border-color: #ff7f50;
+  box-shadow: 0 0 0 1px #ff7f50;
 }
 
 .button {
   padding: 1rem;
-  background-color: #ff0000;
-  color: white;
+  background-color: #ff7f50;
+  color: #1e2438;
   border: none;
   border-radius: 6px;
   font-size: 1rem;
@@ -86,7 +88,7 @@
 }
 
 .button:hover {
-  background-color: #ff0000;
+  background-color: #e05c2a;
 }
 
 .actions {
@@ -94,21 +96,21 @@
   flex-direction: column;
   gap: 0.75rem;
   margin-top: 1.5rem;
-  border-top: 1px solid #323238;
+  border-top: 1px solid #2f364f;
   padding-top: 1.5rem;
 }
 
 .linkButton {
   background: none;
   border: none;
-  color: #c4c4cc;
+  color: #9aa3bf;
   cursor: pointer;
   font-size: 0.875rem;
   transition: color 0.2s;
 }
 
 .linkButton:hover {
-  color: #e1e1e6;
+  color: #eef0f6;
   text-decoration: underline;
 }
 
@@ -120,18 +122,18 @@
 }
 
 .success {
-  background-color: #015f43;
-  color: #e1e1e6;
+  background-color: #3ecf8e;
+  color: #0d1120;
 }
 
 .error {
-  background-color: #ff0000;
-  color: #e1e1e6;
+  background-color: #e05c5c;
+  color: #eef0f6;
 }
 
 .info {
-  background-color: #323238;
-  color: #e1e1e6;
+  background-color: #2f364f;
+  color: #eef0f6;
 }
 
 .passwordWrapper {
@@ -153,7 +155,7 @@
   transform: translateY(-50%);
   background: transparent;
   border: none;
-  color: #ff0000;
+  color: #ff7f50;
   font-size: 0.875rem;
   font-weight: 600;
   cursor: pointer;
@@ -162,5 +164,44 @@
 }
 
 .togglePasswordBtn:hover {
-  color: #563ad2;
+  color: #ffb38a;
+}
+.description {
+  color: #9aa3bf;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.devBox {
+  margin-top: 1.5rem;
+  background-color: #1e2438;
+  border: 1px dashed #ff7f50;
+  border-radius: 6px;
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.825rem;
+  color: #c4c4cc;
+}
+
+.devBox strong {
+  color: #ff7f50;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.devToken {
+  display: block;
+  word-break: break-all;
+  background-color: #0d1120;
+  padding: 0.5rem;
+  border-radius: 4px;
+  color: #3ecf8e;
+  font-size: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }
